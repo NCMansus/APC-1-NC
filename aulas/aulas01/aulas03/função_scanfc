@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main(){
+char tecla;
+int idade;
+float nota;
+
+printf("informe os valores das variaveis:\n");
+scanf("%c", &tecla);
+scanf("%i", &idade);
+scanf("%f", &nota);
+
+printf(" os valores informados foram:\n");
+printf("tecla = %c\n", tecla);
+printf("idade = %i\n", idade);
+printf("nota = %f\n", nota);
+
+
+return 0;
+
+
+}
